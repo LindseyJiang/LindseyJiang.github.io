@@ -29,10 +29,12 @@ PFF combats clogging from traditional techniques such as filters, which hold bac
 
 ## Design
 
-<figure style="display: flex; gap: 10px;">
-  <img src="/assets/img/MF_Mold.jpeg" alt="Mold" style="width: 50%;">
-  <img src="/assets/img/MF_Cast.jpeg" alt="Cast" style="width: 50%;">
-  <figcaption> Pictures of device mold (left) and cast (left)>
+<figure style="text-align: center;">
+  <div style="display: flex; gap: 10px;">
+    <img src="/assets/img/MF_Mold.jpeg" alt="Resin-printed mold" style="width: 50%;">
+    <img src="/assets/img/MF_Cast.jpeg" alt="Cast PDMS device" style="width: 50%;">
+  </div>
+  <figcaption>Figure 2: Device mold (left) and cast (right).</figcaption>
 </figure>
 
 <figure style="text-align: center;">
