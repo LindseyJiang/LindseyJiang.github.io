@@ -2,8 +2,8 @@
 title: "Pinch Flow Fractionation Device"
 excerpt: "Resin-printed microfluidic device that uses enhanced pinch flow fractionation to separate particles by size."
 header:
-  image: /assets/img/Setup.jpeg
-  teaser: /assets/img/Setup.jpeg
+  image: /assets/img/MF_Setup.jpeg
+  teaser: /assets/img/MF_Setup.jpeg
 
 ---
 
@@ -25,11 +25,11 @@ The separation can be amplified by dividing the broadening section into a sink a
 
 PFF allows precise control of laminar flow of various particles, such as erythrocytes. One 2005 study successfully utilized asymmetric pinched flow fractionation (AsPFF) to separate erythrocytes from blood ([Takagi et al., 2005](PASTE_LINK_HERE)).
 
-PFF combats the issue of clogging from traditional techniques such as filters, which hold back what it can't pass. Retained particles accumulate on the surface and decrease flow. Although PFF doesn't typically require regular cleaning like filters, it can still experience blockages which led to the development of AsPFF.
+PFF combats clogging from traditional techniques such as filters, which hold back what they can't pass. Retained particles accumulate on the surface and decrease flow. Although PFF doesn't typically require regular cleaning like filters, it can still experience blockages, which led to the development of AsPFF.
 
 ## Design
 
-To maximize the distance between the centers of particles and the wall, y<sub>EPFF</sub>, I aimed to maximize the R<sub>E</sub> and d<sub>E</sub>. This came from the equation $$R \frac{}{w}$$
+To maximize the distance between the centers of particles and the wall, y<sub>EPFF</sub>, I aimed to maximize the R<sub>E</sub> and d<sub>E</sub>. This came from the equation $$R (\frac{R<sub>E</sub>}{R<sub>s</sub>} + 1) \frac{d<sub>E</sub>}{w<sub>p</sub>} r<sub>p</sub> $$
 
 - Max. narrow and wide lengths
   - Narrow length matters more because narrow width makes a smaller denominator than wide width and therefore larger hydraulic resistance.
@@ -51,7 +51,7 @@ I kind of stopped caring about the max diameter particle after the enhancement s
 #### Critical dimensions
 
 <div style="text-align: center;">
-  <img src="/assets/img/PLACEHOLDER_channel_sketch" alt="Sketch showing critical dimensions of channels" width="60%">
+  <img src="/assets/img/mf_dimension_sketch.png" alt="Sketch showing critical dimensions of channels" width="60%">
 </div>
 
 ## Fabrication Instructions
