@@ -18,8 +18,6 @@ Expected Graduation: May 2027
 * Manufacturing Intern at ABB
 
 ## Technical Skills
-* Digital Fabrication
+* Digital Fabrication (Filament Printing, Resin Printing, pSLS Printing)
 * Programming (Python, Java, C++, MATLAB, Copilot Studio)
-
-## Publications/Awards 
-* 2020 Bronze President's Volunteer Service Award 
+* CAD (SolidWorks, Fusion360, AutoCAD)
