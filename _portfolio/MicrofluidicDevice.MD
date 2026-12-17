@@ -34,10 +34,10 @@ For my project, I designed a chip capable of separating particles of two size ra
 2) 125 - 150 \mu m 
 
 To maximize the distance between the particles' centers and the wall, y<sub>EPFF</sub>, I aimed to maximize the R<sub>E</sub> (the total hydraulic resistance of the sink segment) and d<sub>E</sub> (the width of the wide segment). This came from the equation
-$$y_{EPFF} = (\frac{R_E{R_s} + 1) \frac{d_E}{w_b>} r_p $$
+$$y_{EPFF} = \left(\frac{R_E}{R_S} + 1\right)\frac{d_E}{w_p}\, r_p$$
 
 To calculate the hydraulic resistance for a rectangle, the following equation was used: 
-$$R = (\frac{12 \mu L}{1 - 0.63(h/w)} * \frac(1}{h^3w})
+$$R = \frac{12 \mu L}{1 - 0.63\,(h/w)} \cdot \frac{1}{h^3 w}$$
 
 R<sub>E</sub> is calculated from adding the resistances of the narrow and wide segments. I therefore aimed to maximize their lengths. I found the narrow length matters more because narrow width results in a smaller denominator than wide width and therefore larger hydraulic resistance.
 
