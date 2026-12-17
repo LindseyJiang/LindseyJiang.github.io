@@ -7,3 +7,10 @@ search: false
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+.archive__item-teaser img[src*="MF_Setup.jpeg"],
+.archive__item-teaser img[src*="finalplier.jpeg"] {
+  height: 200px;
+  object-fit: cover;
+  object-position: center 70%;
+}
