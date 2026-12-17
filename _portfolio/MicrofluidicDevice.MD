@@ -29,6 +29,27 @@ PFF combats clogging from traditional techniques such as filters, which hold bac
 
 ## Design
 
+<figure style="display: flex; gap: 10px;">
+  <img src="/assets/img/MF_Mold.jpeg" alt="Mold" style="width: 50%;">
+  <img src="/assets/img/MF_Cast.jpeg" alt="Cast" style="width: 50%;">
+  <figcaption> Pictures of device mold (left) and cast (left)>
+</figure>
+
+<figure style="text-align: center;">
+  <div style="position: relative; width: 80%; margin: 0 auto; padding-bottom: 45%; height: 0; overflow: hidden;">
+    <iframe
+      src="https://www.youtube.com/embed/8S6DUHDhT3E"
+      title="Pinch flow fractionation device separating particles"
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+  <figcaption>Video demonstration of the device. The large particles are orange and the small particles are green. In the first half of the video, the large particles successfully exit through the middle outlet channel. It may be difficult to see the small particles. There were some inconsistencies in the particles' paths as well as bubbles, which are likely due to the enhancement segment and miscalculated outlet rates. 
+</figcaption>
+</figure>
+
 For my project, I designed a chip capable of separating particles of two size ranges: 
 1) 52 - 63 \mu m 
 2) 125 - 150 \mu m 
@@ -39,19 +60,18 @@ $$y_{EPFF} = \left(\frac{R_E}{R_S} + 1\right)\frac{d_E}{w_p}\, r_p$$
 To calculate the hydraulic resistance for a rectangle, the following equation was used: 
 $$R = \frac{12 \mu L}{1 - 0.63\,(h/w)} \cdot \frac{1}{h^3 w}$$
 
-R<sub>E</sub> is calculated from adding the resistances of the narrow and wide segments. I therefore aimed to maximize their lengths. I found the narrow length matters more because narrow width results in a smaller denominator than wide width and therefore larger hydraulic resistance.
+R<sub>E</sub> is calculated by adding the resistances of the narrow and wide segments. I therefore aimed to maximize their lengths. I found the narrow length matters more because narrow width results in a smaller denominator than wide width and therefore larger hydraulic resistance.
 
-I minimzed the narrow width by selecting the closest start to be the maximum diameter particle edge (broad_width - y_pos_max + max_dia / 2). I chose not to minimize wide width because although it would increase R<sub>wide</sub> by a little bit, it would cut d<sub>E</sub> linearly. 
+I minimized the narrow width by selecting the closest start to be the maximum diameter particle edge (broad_width - y_pos_max + max_dia / 2). I chose not to minimize wide width because although it would increase R<sub>wide</sub> by a little bit, it would cut d<sub>E</sub> linearly. 
 
 I selected sink length and sink width to minimize in order to minimize the RS and wp. I also kept channel height at 300 \mu m to ensure proper bonding. 
 
-To allow for the particles to rise/fall, the distances between the enhancement section and the pinch/outlet tunnels were multiplied by the width by 1.25x. One study claimed it only needed to be 1x, while my professor's guess was 3x. To maximize lengths, I selected a multiplier closer to 1.  
+To allow for the particles to rise/fall, the distances between the enhancement section and the pinch/outlet tunnels were multiplied by the width by 1.25x. One study claimed it only needed to be 1x, while my professor's guess was 3x. To maximize lengths, I selected a multiplier closer to 1. Below is a drawing depicting my chip's final dimensions.   
 
-#### Critical dimensions
-
-<div style="text-align: center;">
+<figure style="text-align: center;">
   <img src="/assets/img/mf_dimension_sketch.png" alt="Sketch showing critical dimensions of channels" width="60%">
-</div>
+  <figcaption>Critical dimensions of the channels.</figcaption>
+</figure>
 
 ## Fabrication Instructions
 
