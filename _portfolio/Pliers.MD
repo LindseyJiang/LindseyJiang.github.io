@@ -14,8 +14,9 @@ The model was originally designed to be print-in-place, meaning that they should
 #### PLA Parts 
 
 <div style="text-align: center;">
-  <img src="/assets/img/pliers_1_and_2" alt="Plier PLA part iterations images" width="60%">
+  <img src="/assets/img/pliers_1_and_2.jpeg" alt="Plier PLA part iterations images" width="60%">
 </div>
+
 I aimed to design the pliers as small as possible for transportability and fast printing time. Larger models were also on the less precise end when I tested previously printed pliers. A tolerance of 0.3 mm was used throughout the entire final design.     
 The specific type of pliers I chose were parallel action pliers, which constrain the movement of the plier’s jaws to remain in parallel. Most other pliers have only a single point of contact while parallel action pliers ensure that the entire face of the jaw comes in contact upon closure. 
 In the first design of the pliers (white model) the three fasteners snapped when I tried to remove the supports. I increased the thickness of all the parts as well as the clearances for the second iteration (black model). The same issue occurred again. Given time constraints, I ultimately resorted to using M2 x 12 screws with nuts to hold the pieces together, deeming the pliers no longer a print-in-place model. The torsion applied by the rotations of the handles onto the hinges was too great for a 2 mm diameter PLA piece, especially since they were printed along the X-Y plane.  
@@ -28,7 +29,7 @@ The first iteration of the spring component was meant to connect to the other en
 I then decided to use a design that was wider than it was tall, which worked much better. I also changed the connection mechanism to lay within the insides of the handles. The dovetail would slide into a cut made in either of the handles from the end. This design was much more successful and allowed for larger cuts to be made as the handles are the thickest part of my design. It is shown below. 
 
 <div style="text-align: center;">
-  <img src="/assets/img/dove_tail" alt="TPU to PLA connection image" width="60%">
+  <img src="/assets/img/dove_tail.png" alt="TPU to PLA connection image" width="60%">
 </div>
 
 After the second iteration, I quickly realized that the component was not tall enough to push the jaws away from each other. I then made the ovals taller and wider, which pushed the jaws apart better. 
