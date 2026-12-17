@@ -53,8 +53,8 @@ PFF combats clogging from traditional techniques such as filters, which hold bac
 </figure>
 
 For my project, I designed a chip capable of separating particles of two size ranges: 
-1) 52 - 63 \mu m 
-2) 125 - 150 \mu m 
+1) 52 - 63 &mu m 
+2) 125 - 150 &mu m 
 
 To maximize the distance between the particles' centers and the wall, y<sub>EPFF</sub>, I aimed to maximize the R<sub>E</sub> (the total hydraulic resistance of the sink segment) and d<sub>E</sub> (the width of the wide segment). This came from the equation
 $$y_{EPFF} = \left(\frac{R_E}{R_S} + 1\right)\frac{d_E}{w_p}\, r_p$$
@@ -62,9 +62,9 @@ $$y_{EPFF} = \left(\frac{R_E}{R_S} + 1\right)\frac{d_E}{w_p}\, r_p$$
 To calculate the hydraulic resistance for a rectangle, the following equation was used: 
 $$R = \frac{12 \mu L}{1 - 0.63\,(h/w)} \cdot \frac{1}{h^3 w}$$
 
-R<sub>E</sub> is calculated by adding the resistances of the narrow and wide segments. I therefore aimed to maximize their lengths. I found the narrow length matters more because narrow width results in a smaller denominator than wide width and therefore larger hydraulic resistance.
+R<sub>E</sub> is calculated by adding the resistances of the narrow and wide segments. I therefore aimed to maximize their lengths. I found that the narrow length matters more because a narrow width results in a smaller denominator than a wide width and therefore larger hydraulic resistance.
 
-I minimized the narrow width by selecting the closest start to be the maximum diameter particle edge (broad_width - y_pos_max + max_dia / 2). I chose not to minimize wide width because although it would increase R<sub>wide</sub> by a little bit, it would cut d<sub>E</sub> linearly. 
+I minimized the narrow width by selecting the closest start to be the maximum diameter particle edge ($$broad_width - y_{pos_max} + max_dia / 2$$). I chose not to minimize wide width because although it would increase R<sub>wide</sub> by a little bit, it would cut d<sub>E</sub> linearly. 
 
 I selected sink length and sink width to minimize in order to minimize the RS and wp. I also kept channel height at 300 \mu m to ensure proper bonding. 
 
