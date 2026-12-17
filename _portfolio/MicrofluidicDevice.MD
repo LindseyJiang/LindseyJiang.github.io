@@ -23,30 +23,29 @@ The separation can be amplified by dividing the broadening section into a sink a
 
 #### Application and benefits over traditional techniques
 
-PFF allows precise control of laminar flow of various particles, such as erythrocytes. One 2005 study successfully utilized asymmetric pinched flow fractionation (AsPFF) to separate erythrocytes from blood ([Takagi et al., 2005](PASTE_LINK_HERE)).
+PFF allows precise control of laminar flow of various particles, such as erythrocytes. One 2005 study successfully utilized asymmetric pinched flow fractionation (AsPFF) to separate erythrocytes from blood ([Takagi et al., 2005](https://dx.doi.org/10.1039/b501885d)).
 
 PFF combats clogging from traditional techniques such as filters, which hold back what they can't pass. Retained particles accumulate on the surface and decrease flow. Although PFF doesn't typically require regular cleaning like filters, it can still experience blockages, which led to the development of AsPFF.
 
 ## Design
 
-To maximize the distance between the centers of particles and the wall, y<sub>EPFF</sub>, I aimed to maximize the R<sub>E</sub> and d<sub>E</sub>. This came from the equation $$R (\frac{R<sub>E</sub>}{R<sub>s</sub>} + 1) \frac{d<sub>E</sub>}{w<sub>p</sub>} r<sub>p</sub> $$
+For my project, I designed a chip capable of separating particles of two size ranges: 
+1) 52 - 63 \mu m 
+2) 125 - 150 \mu m 
 
-- Max. narrow and wide lengths
-  - Narrow length matters more because narrow width makes a smaller denominator than wide width and therefore larger hydraulic resistance.
-- Min. narrow width
-  - Narrow: selected closest start to max diameter particle edge (broad_width - y_pos_max + max_dia / 2)
-  - Wide width is the same thing as dE but I don't care about minimizing width b/c R_E = R_narrow + R_wide, and resistance falls roughly as 1/w, so the wide section contributes very little. Making it narrower adds a bit of R_E but cuts d_E linearly.
+To maximize the distance between the particles' centers and the wall, y<sub>EPFF</sub>, I aimed to maximize the R<sub>E</sub> (the total hydraulic resistance of the sink segment) and d<sub>E</sub> (the width of the wide segment). This came from the equation
+$$y_{EPFF} = (\frac{R_E{R_s} + 1) \frac{d_E}{w_b>} r_p $$
 
-I want to minimize the RS and wp.
+To calculate the hydraulic resistance for a rectangle, the following equation was used: 
+$$R = (\frac{12 \mu L}{1 - 0.63(h/w)} * \frac(1}{h^3w})
 
-- Min. sink length
-- Max. sink width
+R<sub>E</sub> is calculated from adding the resistances of the narrow and wide segments. I therefore aimed to maximize their lengths. I found the narrow length matters more because narrow width results in a smaller denominator than wide width and therefore larger hydraulic resistance.
 
-#### Notes
+I minimzed the narrow width by selecting the closest start to be the maximum diameter particle edge (broad_width - y_pos_max + max_dia / 2). I chose not to minimize wide width because although it would increase R<sub>wide</sub> by a little bit, it would cut d<sub>E</sub> linearly. 
 
-To allow for the particles to rise/fall, the distances between the enhancement section and the pinch/outlet tunnels were multiplied by the width by 1.25x because one of the papers says it is 1x but Prof. Florian says it's 3 but then revised it and was like oh it's closer than I though it was.
+I selected sink length and sink width to minimize in order to minimize the RS and wp. I also kept channel height at 300 \mu m to ensure proper bonding. 
 
-I kind of stopped caring about the max diameter particle after the enhancement section (just placed the outlet separation at the midpoint between the large and small particle
+To allow for the particles to rise/fall, the distances between the enhancement section and the pinch/outlet tunnels were multiplied by the width by 1.25x. One study claimed it only needed to be 1x, while my professor's guess was 3x. To maximize lengths, I selected a multiplier closer to 1.  
 
 #### Critical dimensions
 
@@ -75,3 +74,5 @@ Most important steps for creating a μfluidic device with resin printing:
 - To dry, lean upside down at an angle until it has a homogeneous sheen (~30 minutes)
 - To cure, leave the supports on and cure for 60 seconds; overcuring can cause warping
 - Remove the support material after curing
+
+
