@@ -34,7 +34,7 @@ PFF combats clogging from traditional techniques such as filters, which hold bac
     <img src="/assets/img/MF_Mold.jpeg" alt="Resin-printed mold" style="width: 50%;">
     <img src="/assets/img/MF_Cast.jpeg" alt="Cast PDMS device" style="width: 50%;">
   </div>
-  <figcaption>Figure 2: Device mold (left) and cast (right).</figcaption>
+  <figcaption>Device mold (left) and cast (right).</figcaption>
 </figure>
 
 <figure style="text-align: center;">
@@ -53,8 +53,8 @@ PFF combats clogging from traditional techniques such as filters, which hold bac
 </figure>
 
 For my project, I designed a chip capable of separating particles of two size ranges: 
-1) 52 - 63 &mu m 
-2) 125 - 150 &mu m 
+1) 52 - 63 &mu;m 
+2) 125 - 150 &mu;m 
 
 To maximize the distance between the particles' centers and the wall, y<sub>EPFF</sub>, I aimed to maximize the R<sub>E</sub> (the total hydraulic resistance of the sink segment) and d<sub>E</sub> (the width of the wide segment). This came from the equation
 $$y_{EPFF} = \left(\frac{R_E}{R_S} + 1\right)\frac{d_E}{w_p}\, r_p$$
@@ -64,9 +64,9 @@ $$R = \frac{12 \mu L}{1 - 0.63\,(h/w)} \cdot \frac{1}{h^3 w}$$
 
 R<sub>E</sub> is calculated by adding the resistances of the narrow and wide segments. I therefore aimed to maximize their lengths. I found that the narrow length matters more because a narrow width results in a smaller denominator than a wide width and therefore larger hydraulic resistance.
 
-I minimized the narrow width by selecting the closest start to be the maximum diameter particle edge ($$broad_width - y_{pos_max} + max_dia / 2$$). I chose not to minimize wide width because although it would increase R<sub>wide</sub> by a little bit, it would cut d<sub>E</sub> linearly. 
+I minimized the narrow width by selecting the closest start to be the maximum diameter particle edge ($$ broad_{width} - y_{pos_max} + max_{dia} / 2$$). I chose not to minimize wide width because although it would increase R<sub>wide</sub> by a little bit, it would cut d<sub>E</sub> linearly. 
 
-I selected sink length and sink width to minimize in order to minimize the RS and wp. I also kept channel height at 300 \mu m to ensure proper bonding. 
+I selected sink length and sink width to minimize in order to minimize the R<sub>s</sub> and w<sub>p</sub>. I also kept channel height at 300 &mu;m to ensure proper bonding. 
 
 To allow for the particles to rise/fall, the distances between the enhancement section and the pinch/outlet tunnels were multiplied by the width by 1.25x. One study claimed it only needed to be 1x, while my professor's guess was 3x. To maximize lengths, I selected a multiplier closer to 1. Below is a drawing depicting my chip's final dimensions.   
 
@@ -77,20 +77,20 @@ To allow for the particles to rise/fall, the distances between the enhancement s
 
 ## Fabrication Instructions
 
-Most important steps for creating a μfluidic device with resin printing:
+Important steps for creating a μfluidic device with resin printing:
 
-#### Printing the mold
+###### Printing the mold
 
 - The bottom of the mold's surface should be parallel to the print bed to prevent layer lines
 - The height of the mold should not be below 100 micrometers
 - Never touch the inside of the mold
 
-#### Bonding requirements
+###### Bonding requirements
 
 - Channels must be at least 3 mm away from the device's edge to provide sufficient surface area to bond the perimeter of the device to the glass slide
 - There must be at least 1.5 mm between channels to allow for proper bonding
 
-#### Post-processing
+###### Post-processing
 
 - Do not exceed 15 total minutes of washing in IPA; the resin may absorb it
 - To dry, lean upside down at an angle until it has a homogeneous sheen (~30 minutes)
