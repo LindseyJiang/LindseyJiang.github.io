@@ -2,8 +2,8 @@
 title: "Generative Design Skateboard Truck Hangar"
 excerpt: "Lightweight skateboard truck hangar with an integrated motor mount created from generative design in Fusion 360. Designs in two materials, AlSi10Mg and 17-4 PH stainless steel, are compared."
 header:
-  image: /assets/img/longboardtruckturning.gif
-  teaser: /assets/img/longboardtruckturning.gif
+  image: /assets/img/GD_Assembly_1.jpeg
+  teaser: /assets/img/GD_Assembly_1.jpeg
 
 ---
  
@@ -37,7 +37,7 @@ Rendering of the completed longboard assembly with the generative design trucks.
     <img src="/assets/img/GD_Assembly_2.jpeg" alt="Printed assembly picture 2" style="width: 33%;">
     <img src="/assets/img/GD_Hangar.jpeg" alt="Picture of printed hangar" style="width: 33%;">
   </div>
-  <figcaption>Device mold (left) and cast (right). The mold was resin-printed via a Form 4 printer and then cast using PDMS.</figcaption>
+  <figcaption>Pictures of the assembled longboard and a picture of the AlSi10Mg design pSLS print. </figcaption>
 </figure>
  
 ## Demonstrations
