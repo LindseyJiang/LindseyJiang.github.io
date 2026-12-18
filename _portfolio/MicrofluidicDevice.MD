@@ -64,7 +64,7 @@ $$R = \frac{12 \mu L}{1 - 0.63\,(h/w)} \cdot \frac{1}{h^3 w}$$
 
 R<sub>E</sub> is calculated by adding the resistances of the narrow and wide segments. I therefore aimed to maximize their lengths. I found that the narrow length matters more because a narrow width results in a smaller denominator than a wide width and therefore larger hydraulic resistance.
 
-I minimized the narrow width by selecting the closest start to be the maximum diameter particle edge &&(broad width - y_{pos_max} + \frac{max dia}{2})&&. I chose not to minimize wide width because although it would increase R<sub>wide</sub> by a little bit, it would cut d<sub>E</sub> linearly. 
+I minimized the narrow width by selecting the closest start to be the maximum diameter particle edge $$(broad width - y_{pos_max} + \frac{max dia}{2})$$. I chose not to minimize wide width because although it would increase R<sub>wide</sub> by a little bit, it would cut d<sub>E</sub> linearly. 
 
 I selected sink length and sink width to minimize in order to minimize the R<sub>s</sub> and w<sub>p</sub>. I also kept channel height at 300 &mu;m to ensure proper bonding. 
 
