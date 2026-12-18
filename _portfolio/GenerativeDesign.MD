@@ -25,7 +25,7 @@ Rendering of the completed longboard assembly with the generative design trucks.
     <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfab1458180eb7e32f?mode=embed"
             style="width: 50%; height: 400px; border: 0;"
             allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
-    <img src="/assets/img/GD_Render.png" alt="Render of hangar assembly" style="width: 50%; height: 400px; object-fit: cover;">
+    <img src="/assets/img/GD_Render.png" alt="Render of hangar assembly" style="width: 50%; height: 400px; object-fit: contain;">
   </div>
   <figcaption>CAD rendering of the longboard assembly (left) and a rendering (right).</figcaption>
 </figure>
@@ -72,10 +72,8 @@ Rendering of the completed longboard assembly with the generative design trucks.
  
 Generative design (GD) is a powerful design tool used in additive manufacturing, primarily for topologically optimizing parts. It uses various algorithms to propose possible geometries given a set of constraints, such as load cases, structural constraints, and preserve/obstacle geometries. Powder bed fusion (PBF) is one of the only methods that can realize these organic geometries, which are often nearly impossible to machine conventionally. This combination is especially applicable in aerospace and automotive industries, where weight is a crucial parameter.
  
-In addition to topological optimization, part reduction is another benefit of pairing GD and PBF. One study from 2023 evaluated its effectiveness in an aerospace case study. Because laser powder bed fusion (L-PBF) cost depends on material volume and size rather than geometric complexity, designers can merge multiple conventionally manufactured pieces into one printed component. GE has produced more than 30,000 LEAP engine fuel nozzles with a 25% reduction in mass and a 20-to-1 reduction in components using this strategy. Consolidation eliminates fasteners, joints, and assembly labor, while removing potential failure points. ([Pilagatti et al., 2023](https://doi.org/10.1007/s00170-023-11259-7))
- 
-A specific automotive example not covered in class is General Motors' seat belt bracket, developed with Autodesk using Fusion 360 generative design. The bracket was additively manufactured and replaces 8 separate parts sourced from multiple vendors, while being 40% lighter and 20% stronger than the bracket used in GM cars. Consolidation also removes the stamping dies for each stamped part, the welding, and the logistics of shipping multiple parts between suppliers. Since PBF cost depends on material volume rather than complexity, merging the assembly into one organic geometry becomes economically viable. ([Autodesk, 2018](https://www.autodesk.com/autodesk-university/ko/node/706)) It should be noted that this was a proof-of-concept part rather than a part in mass production.
- 
+In addition to topological optimization, part reduction is another benefit of pairing GD and PBF. One study from 2023 evaluated its effectiveness in an aerospace case study. Because laser powder bed fusion (L-PBF) cost depends on material volume and size rather than geometric complexity, designers can merge multiple conventionally manufactured pieces into one printed component. GE has produced more than 30,000 LEAP engine fuel nozzles with a 25% reduction in mass and a 20-to-1 reduction in components using this strategy. Consolidation eliminates fasteners, joints, and assembly labor, while removing potential failure points ([Pilagatti et al., 2023](https://doi.org/10.1007/s00170-023-11259-7)).
+  
 ### Load Cases
  
 Load cases are extremely important for the algorithms to understand how forces affect the design, because the generative solver only places material where the loads require it. Inaccurate or missing loads produce a part that is either over-built or unsafe in the situations that were not modeled.
