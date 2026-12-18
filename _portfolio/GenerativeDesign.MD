@@ -25,7 +25,7 @@ Rendering of the completed longboard assembly with the generative design trucks.
     <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfab1458180eb7e32f?mode=embed"
             style="width: 50%; height: 400px; border: 0;"
             allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
-    <img src="/assets/img/GD_Render.jpeg" alt="Render of hangar assembly" style="width: 50%; height: 400px; object-fit: cover;">
+    <img src="/assets/img/GD_Render.png" alt="Render of hangar assembly" style="width: 50%; height: 400px; object-fit: cover;">
   </div>
   <figcaption>CAD rendering of the longboard assembly (left) and a rendering (right).</figcaption>
 </figure>
