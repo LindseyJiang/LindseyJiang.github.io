@@ -1,19 +1,13 @@
 ---
 title: "Generative Design Skateboard Truck Hangar"
-excerpt: "This design project used generative design in Fusion 360 to create a lightweight skateboard truck hangar with an integrated motor mount. Designs in two materials, AlSi10Mg and 17-4 PH stainless steel, are compared."
+excerpt: "Lightweight skateboard truck hangar with an integrated motor mount created from generative design in Fusion 360. Designs in two materials, AlSi10Mg and 17-4 PH stainless steel, are compared."
 header:
   image: /assets/img/longboardtruckturning.gif
   teaser: /assets/img/longboardtruckturning.gif
-gallery:
-  - url: /assets/img/longboardtruckrender.jpg
-    image_path: assets/img/longboardtruckrender.jpg
-    alt: "placeholder image 1"
-  - url: /assets/img/longboardtruckprinted.jpg
-    image_path: assets/img/longboardtruckprinted.jpg
-    alt: "placeholder image 2"
+
 ---
  
-This design project used generative design (GD) in Fusion 360 to create a lightweight longboard truck hangar with an integrated motor mount for a Flipsky 6374 motor. Two generative studies were run with identical load cases, one in AlSi10Mg and one in 17-4 PH stainless steel, and the outcomes were compared on mass, stress, safety factor, and displacement. The selected design was printed as a polymer SLS (pSLS) model and fitted to a longboard deck to check pivot clearance and belt drive alignment.
+This design project used generative design (GD) in Fusion 360 to create a lightweight skateboard truck hangar with an integrated motor mount for a Flipsky 6374 motor. Two generative studies were run with identical load cases, one in AlSi10Mg and one in 17-4 PH stainless steel, and the outcomes were compared on mass, stress, safety factor, and displacement. The selected design was printed as a polymer SLS (pSLS) model and fitted to a skateboard deck to check pivot clearance and belt drive alignment.
  
 ## Fusion 360 Models
  
@@ -23,25 +17,43 @@ This design project used generative design (GD) in Fusion 360 to create a lightw
 #### 17-4 PH
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf580eb0abca986775?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
  
-## Completed Assembly
+## Assembly
 Rendering of the completed longboard assembly with the generative design trucks.
  
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfab1458180eb7e32f?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+<figure style="text-align: center;">
+  <div style="display: flex; gap: 10px; align-items: stretch;">
+    <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfab1458180eb7e32f?mode=embed"
+            style="width: 50%; height: 400px; border: 0;"
+            allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
+    <img src="/assets/img/GD_Render.jpeg" alt="Render of hangar assembly" style="width: 50%; height: 400px; object-fit: cover;">
+  </div>
+  <figcaption>CAD rendering of the longboard assembly (left) and a rendering (right).</figcaption>
+</figure>
  
 ## Printed Model
-<!-- TODO: add real life photos of the pSLS printed truck alone and attached to the longboard deck -->
-![pSLS printed truck alone](/assets/img/longboardtruckprintedalone.jpg)
-![pSLS printed truck attached to the longboard deck](/assets/img/longboardtruckprinteddeck.jpg)
+<figure style="text-align: center;">
+  <div style="display: flex; gap: 10px;">
+    <img src="/assets/img/GD_Assembly_1.jpeg" alt="Printed assembly picture 1" style="width: 33%;">
+    <img src="/assets/img/GD_Assembly_2.jpeg" alt="Printed assembly picture 2" style="width: 33%;">
+    <img src="/assets/img/GD_Hangar.jpeg" alt="Picture of printed hangar" style="width: 33%;">
+  </div>
+  <figcaption>Device mold (left) and cast (right). The mold was resin-printed via a Form 4 printer and then cast using PDMS.</figcaption>
+</figure>
  
 ## Demonstrations
-<!-- TODO: add the two GIFs -->
-**Turning:** the truck pivots with enough clearance around the pivot point.
- 
-![Truck turning on the deck](/assets/img/longboardtruckturning.gif)
- 
-**Drivetrain:** the motor rotating the pulley, belt, and wheels.
- 
-![Motor driving the pulley, belt, and wheels](/assets/img/longboardtruckdrivetrain.gif)
+
+<figure style="text-align: center;">
+  <div style="display: flex; gap: 10px; align-items: flex-start;">
+    <div style="width: 50%;">
+      <img src="/assets/img/GD_Turning.gif" alt="Truck turning on the deck" style="width: 100%;">
+      <p><strong>Turning:</strong> the truck pivots with enough clearance around the pivot point.</p>
+    </div>
+    <div style="width: 50%;">
+      <img src="/assets/img/GD_MotorVid.gif" alt="Motor driving the pulley, belt, and wheels" style="width: 100%;">
+      <p><strong>Drivetrain:</strong> the motor rotating the pulley, belt, and wheels.</p>
+    </div>
+  </div>
+</figure>
  
 ## Applied Forces
  
@@ -60,7 +72,7 @@ Rendering of the completed longboard assembly with the generative design trucks.
  
 Generative design (GD) is a powerful design tool used in additive manufacturing, primarily for topologically optimizing parts. It uses various algorithms to propose possible geometries given a set of constraints, such as load cases, structural constraints, and preserve/obstacle geometries. Powder bed fusion (PBF) is one of the only methods that can realize these organic geometries, which are often nearly impossible to machine conventionally. This combination is especially applicable in aerospace and automotive industries, where weight is a crucial parameter.
  
-In addition to topological optimization, part reduction is another benefit of pairing GD and PBF. One study from 2023 evaluated its effectiveness in an aerospace case study. Because laser powder bed fusion (L-PBF) cost depends on material volume and size rather than geometric complexity, designers can merge multiple conventionally manufactured pieces into one printed component. GE has produced more than 30,000 LEAP engine fuel nozzles with a 25% reduction in mass and a 20 to 1 reduction in components using this strategy. Consolidation eliminates fasteners, joints, and assembly labor, while removing potential failure points. ([Pilagatti et al., 2023](https://doi.org/10.1007/s00170-023-11259-7))
+In addition to topological optimization, part reduction is another benefit of pairing GD and PBF. One study from 2023 evaluated its effectiveness in an aerospace case study. Because laser powder bed fusion (L-PBF) cost depends on material volume and size rather than geometric complexity, designers can merge multiple conventionally manufactured pieces into one printed component. GE has produced more than 30,000 LEAP engine fuel nozzles with a 25% reduction in mass and a 20-to-1 reduction in components using this strategy. Consolidation eliminates fasteners, joints, and assembly labor, while removing potential failure points. ([Pilagatti et al., 2023](https://doi.org/10.1007/s00170-023-11259-7))
  
 A specific automotive example not covered in class is General Motors' seat belt bracket, developed with Autodesk using Fusion 360 generative design. The bracket was additively manufactured and replaces 8 separate parts sourced from multiple vendors, while being 40% lighter and 20% stronger than the bracket used in GM cars. Consolidation also removes the stamping dies for each stamped part, the welding, and the logistics of shipping multiple parts between suppliers. Since PBF cost depends on material volume rather than complexity, merging the assembly into one organic geometry becomes economically viable. ([Autodesk, 2018](https://www.autodesk.com/autodesk-university/ko/node/706)) It should be noted that this was a proof-of-concept part rather than a part in mass production.
  
@@ -96,6 +108,5 @@ GD is most useful in applications that are strongly affected by weight, performa
 * **Aerospace:** reducing the mass of a bracket or fitting can cut fuel use or add payload. High part cost is also more acceptable.
 * **High-performance automotive:** weight and stiffness heavily affect lap time. Production is usually one-off, meaning tooling and per-part speed matter less.
 * **Thermal and fluid components:** thermal analysis can be used to design for better temperature distribution. For example, CPU cooler thermal resistance decreased by 55% after applying GD.
- 
-{% include gallery caption="Rendering of the longboard assembly and the printed truck." %}
+
  
