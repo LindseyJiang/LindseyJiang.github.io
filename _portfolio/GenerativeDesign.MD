@@ -1,6 +1,6 @@
 ---
 title: "Generative Design Skateboard Truck Hangar"
-excerpt: "Lightweight skateboard truck hangar with an integrated motor mount created from generative design in Fusion 360. Designs in two materials, AlSi10Mg and 17-4 PH stainless steel, are compared."
+excerpt: "Lightweight skateboard truck hangar with an integrated motor mount created from generative design in Fusion 360."
 header:
   image: /assets/img/GD_Header.jpeg
   teaser: /assets/img/GD_Assembly_1.jpeg
