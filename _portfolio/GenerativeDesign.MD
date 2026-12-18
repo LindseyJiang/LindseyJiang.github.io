@@ -2,9 +2,8 @@
 title: "Generative Design Skateboard Truck Hangar"
 excerpt: "Lightweight skateboard truck hangar with an integrated motor mount created from generative design in Fusion 360. Designs in two materials, AlSi10Mg and 17-4 PH stainless steel, are compared."
 header:
-  image: /assets/img/GD_Assembly_1.jpeg
+  image: /assets/img/GD_Header.jpeg
   teaser: /assets/img/GD_Assembly_1.jpeg
-
 ---
  
 This design project used generative design (GD) in Fusion 360 to create a lightweight skateboard truck hangar with an integrated motor mount for a Flipsky 6374 motor. Two generative studies were run with identical load cases, one in AlSi10Mg and one in 17-4 PH stainless steel, and the outcomes were compared on mass, stress, safety factor, and displacement. The selected design was printed as a polymer SLS (pSLS) model and fitted to a skateboard deck to check pivot clearance and belt drive alignment.
