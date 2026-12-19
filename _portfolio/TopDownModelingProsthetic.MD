@@ -66,38 +66,44 @@ The holder was modeled under the assumption that Ellie already wears a wristwatc
 
 <figure style="text-align: center;">
   <div style="display: flex; gap: 10px;">
-    <img src="/assets/img/UP_Slim_Print.jpeg" alt="Printed slim probe holder" style="width: 50%;">
-    <img src="/assets/img/UP_Large_Print.jpeg" alt="Printed large probe holder" style="width: 50%;">
+    <img src="/assets/img/Ellie_Printed_Parts.jpeg" alt="Printed holder parts" style="width: 50%;">
+    <img src="/assets/img/Ellie_Demo.jpeg" alt="Testing holder" style="width: 50%;">
   </div>
-  <figcaption>Printed slim holder (left) and large holder (right).</figcaption>
-</figure>
-
-<figure style="text-align: center;">
-  <div style="display: flex; gap: 10px;">
-    <img src="/assets/img/UP_Plaster_Slim.jpeg" alt="Slim holder mounted on plaster model with probe" style="width: 50%;">
-    <img src="/assets/img/UP_Plaster_Large.jpeg" alt="Large holder mounted on plaster model with probe" style="width: 50%;">
-  </div>
-  <figcaption>Both holders mounted on the plaster model of Ellie's hand with a probe in place.</figcaption>
+  <figcaption>Printed holder parts (left) and testing picture (right).</figcaption>
 </figure>
 
 ## Design Choices and Testing
 
-I chose snap-fit parts to give the sturdiest possible fit for the probes. This choice has a drawback: if Ellie changes hospitals or the standard probe size changes, the fittings become useless, because each one is shaped to a specific probe.
+I chose snap-fit parts to give the sturdiest possible fit for the probes. This choice has a drawback: if Ellie changes hospitals or the standard probe size changes, the fittings become useless because each one is shaped to a specific probe.
+
+<figure style="text-align: center;">
+  <div style="display: flex; gap: 10px;">
+      <img src="/assets/img/Ellie_Snap_Fits.jpeg" alt="Printed snap fit parts" style="width: 60%;">
+  </div>
+  <figcaption>Printed snap fit parts. </figcaption>
+</figure>
 
 Testing also revealed that the plastic band inserts were difficult to maneuver. Pressing them into the watch strap took more dexterity than is ideal for a user with limited use of one hand. A snap-button embedded directly in the flexible band would likely be easier to secure.
+
+<figure style="text-align: center;">
+  <div style="display: flex; gap: 10px;">
+    <img src="/assets/img/Ellie_Insert_GIF.gif" alt="Inserts demo" style="width:60%;">
+  </div>
+  <figcaption>Demonstration of how the inserts bend. Their ends hook into the internal cuts in the flexible band. </figcaption>
+</figure>
 
 ## Material Choice
 
 The holder has to withstand repeated cleaning with germicidal wipes, and the band touches skin, so material choice mattered.
 
-- **Rigid parts:** PETG, ASA, or ABS. PETG has good resistance to alcohols and to quaternary ammonium compounds ("quats"), which are common in disinfectant wipes. ASA and ABS are also tough and chemically resistant.
-- **Band:** TPU, not resin. Flexible resin prints can become tacky after repeated wiping because they are difficult to cure completely, and under-cured material can leach.
+- **Rigid parts:** PETG, ASA, or ABS. PETG resists alcohols and quaternary ammonium compounds ("quats"), which are common in disinfectant wipes. ASA and ABS are also tough and chemically resistant.
+- **Band:** TPU, not resin. Flexible resin prints can become tacky after repeated wiping because they are hard to cure fully, and under-cured material can leach.
 
 Before relying on any material, I would wipe a printed test coupon many times, letting it dry between wipes, and check for tackiness, swelling, discoloration, or cracking. I would also check each probe manufacturer's list of approved disinfectants.
 
 ## Limitations and Future Work
 
-All plastics creep over time. After enough use and cleaning cycles, the snap-fit parts will lose the dimensional accuracy they started with, and the probes will fit more loosely. The same applies to the plastic band inserts, which would lose strength and eventually stop keeping the band clipped to the wristwatch strap.
+All plastics creep over time. After enough use and cleaning cycles, the snap-fit parts will lose the dimensional accuracy they started with and the probes will fit more loosely. The same applies to the plastic band inserts, which would lose strength and eventually stop keeping the band clipped to the wristwatch strap.
 
 With more time, I would:
 
