@@ -2,8 +2,8 @@
 title: "Wearable Ultrasound Probe Holder"
 excerpt: "Top-down modeled, 3D-printed holder that lets a nurse with a partial hand hold slim and large ultrasound probes against her palm."
 header:
-  image: /assets/img/UP_Hero.jpeg
-  teaser: /assets/img/UP_Hero.jpeg
+  image: /assets/img/Ellie_Cover.jpeg
+  teaser: /assets/img/Ellie_Cover.jpeg
 
 ---
 
@@ -24,35 +24,36 @@ During one of her visits, Ellie laid out the design constraints:
 ## Design
 
 #### Interactive CAD models
-<figure style="text-align: center;">
-  <div style="position: relative; width: 80%; margin: 0 auto; padding-bottom: 60%; height: 0; overflow: hidden;">
-    <iframe
-      src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa07ceefb6f71cbaf?mode=embed"
-      title="Slim probe holder CAD model"
-      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-      frameborder="0"
-      allowfullscreen="true"
-      webkitallowfullscreen="true"
-      mozallowfullscreen="true">
-    </iframe>
-  </div>
-  <figcaption>Slim probe holder.</figcaption>
-</figure>
-
-<figure style="text-align: center;">
-  <div style="position: relative; width: 80%; margin: 0 auto; padding-bottom: 60%; height: 0; overflow: hidden;">
-    <iframe
-      src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf675811ea327b257c?mode=embed"
-      title="Large probe holder CAD model"
-      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-      frameborder="0"
-      allowfullscreen="true"
-      webkitallowfullscreen="true"
-      mozallowfullscreen="true">
-    </iframe>
-  </div>
-  <figcaption>Large probe holder.</figcaption>
-</figure>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
+  <figure style="flex: 1 1 300px; margin: 0; text-align: center;">
+    <div style="position: relative; width: 100%; padding-bottom: 75%; height: 0; overflow: hidden;">
+      <iframe
+        src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa07ceefb6f71cbaf?mode=embed"
+        title="Slim probe holder CAD model"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+        frameborder="0"
+        allowfullscreen="true"
+        webkitallowfullscreen="true"
+        mozallowfullscreen="true">
+      </iframe>
+    </div>
+    <figcaption>Slim probe holder.</figcaption>
+  </figure>
+  <figure style="flex: 1 1 300px; margin: 0; text-align: center;">
+    <div style="position: relative; width: 100%; padding-bottom: 75%; height: 0; overflow: hidden;">
+      <iframe
+        src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf675811ea327b257c?mode=embed"
+        title="Large probe holder CAD model"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+        frameborder="0"
+        allowfullscreen="true"
+        webkitallowfullscreen="true"
+        mozallowfullscreen="true">
+      </iframe>
+    </div>
+    <figcaption>Large probe holder.</figcaption>
+  </figure>
+</div>
 
 #### Top-down modeling
 
