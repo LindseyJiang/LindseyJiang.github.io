@@ -61,7 +61,7 @@ I used top-down modeling in Fusion to drive the geometry of the main components.
 
 Snap-fit parts were created to match the unique shape of each probe. A band was then created to run laterally along Ellie's arm and hold those fittings through a dovetail connection. The band slides into an opening in the probe attachment, which lets Ellie adjust where the probe sits on her palm.
 
-The holder was modeled under the assumption that Ellie already wears a wristwatch-style strap. The new band secures to either side of that strap through top-down modeled inserts. I made internal cuts in the band where the inserts latch on, which clips the band to the existing strap.
+The holder was modeled under the assumption that Ellie already wears a wristwatch-style strap. The new band secures to either side of that strap through top-down modeled inserts. I made internal cuts in the band where the inserts latch on, clipping the band to the existing strap.
 
 ## Printed Prototype
 
@@ -100,7 +100,7 @@ The holder has to withstand repeated cleaning with germicidal wipes, and the ban
 - **Rigid parts:** PETG, ASA, or ABS. PETG resists alcohols and quaternary ammonium compounds ("quats"), which are common in disinfectant wipes. ASA and ABS are also tough and chemically resistant.
 - **Band:** TPU, not resin. Flexible resin prints can become tacky after repeated wiping because they are hard to cure fully, and under-cured material can leach.
 
-Before relying on any material, I would wipe a printed test coupon many times, letting it dry between wipes, and check for tackiness, swelling, discoloration, or cracking. I would also check each probe manufacturer's list of approved disinfectants.
+Before relying on any material, I would wipe a printed test part many times, letting it dry between wipes and check for tackiness, swelling, discoloration, or cracking. I would also check each probe manufacturer's list of approved disinfectants.
 
 ## Limitations and Future Work
 
