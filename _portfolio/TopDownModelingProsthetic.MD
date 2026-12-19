@@ -78,16 +78,16 @@ The holder was modeled under the assumption that Ellie already wears a wristwatc
 I chose snap-fit parts to give the sturdiest possible fit for the probes. This choice has a drawback: if Ellie changes hospitals or the standard probe size changes, the fittings become useless because each one is shaped to a specific probe.
 
 <figure style="text-align: center;">
-  <div style="display: flex; gap: 10px;">
-      <img src="/assets/img/Ellie_Snap_Fits.jpeg" alt="Printed snap fit parts" style="width: 60%;">
+  <div style="display: flex; gap: 10px; justify-content: center;">
+    <img src="/assets/img/Ellie_Snap_Fits.jpeg" alt="Printed snap fit parts" style="width: 60%;">
   </div>
-  <figcaption>Printed snap fit parts. </figcaption>
+  <figcaption>Printed snap fit parts.</figcaption>
 </figure>
 
 Testing also revealed that the plastic band inserts were difficult to maneuver. Pressing them into the watch strap took more dexterity than is ideal for a user with limited use of one hand. A snap-button embedded directly in the flexible band would likely be easier to secure.
 
 <figure style="text-align: center;">
-  <div style="display: flex; gap: 10px;">
+  <div style="display: flex; gap: 10px; justify-content: center;">
     <img src="/assets/img/Ellie_Insert_GIF.gif" alt="Inserts demo" style="width:60%;">
   </div>
   <figcaption>Demonstration of how the inserts bend. Their ends hook into the internal cuts in the flexible band. </figcaption>
